@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "node --experimental-strip-types scripts/test-festive-theme.mjs",
     "export:logo": "node scripts/export-brand-png.mjs",
     "optimize:logbook-preview": "node scripts/optimize-logbook-preview.mjs"
   },

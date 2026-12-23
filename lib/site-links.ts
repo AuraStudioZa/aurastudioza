@@ -19,6 +19,7 @@ export const siteLinks = {
   expenses: "/expenses",
   emailSignature: "/email-signature",
   vatCalculator: "/vat-calculator",
+  tabkeeper: "/tabkeeper",
   /** Draft only — not in nav/sitemap until go-ahead. Route: `draft/web-design/` */
   webDesign: "/web-design",
   blog: "/blog",

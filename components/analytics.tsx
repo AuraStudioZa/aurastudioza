@@ -18,7 +18,9 @@ export function Analytics() {
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              gtag('config', '${gaId}');
+              gtag('config', '${gaId}', {
+                linker: { domains: ['aurastudioza.com', 'app.aurastudioza.com', 'logbook.aurastudioza.com'] }
+              });
             `}
           </Script>
         </>

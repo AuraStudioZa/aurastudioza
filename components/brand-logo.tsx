@@ -1,4 +1,5 @@
 import { AuraStudioZaMark } from "./aurastudioza-mark";
+import { FestiveHat } from "./festive-hat";
 
 type BrandLogoProps = {
   href?: string | null;
@@ -7,10 +8,17 @@ type BrandLogoProps = {
 
 export function BrandLogo({ href = "/", variant = "compact" }: BrandLogoProps) {
   const mark = (
-    <AuraStudioZaMark
-      variant={variant}
-      className={variant === "hero" ? "brand-mark-hero" : "brand-mark-compact"}
-    />
+    <span
+      className={
+        variant === "hero" ? "brand-mark-wrap brand-mark-wrap-hero" : "brand-mark-wrap brand-mark-wrap-compact"
+      }
+    >
+      <AuraStudioZaMark
+        variant={variant}
+        className={variant === "hero" ? "brand-mark-hero" : "brand-mark-compact"}
+      />
+      <FestiveHat />
+    </span>
   );
 
   const shellClass =

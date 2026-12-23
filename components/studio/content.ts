@@ -56,4 +56,14 @@ export const freeTools = [
     href: "/vat-calculator",
     highlights: ["40+ countries", "Live currency format", "Copy breakdown"],
   },
+  {
+    slug: "tabkeeper",
+    name: "TabKeeper",
+    tagline: "Keep active tabs, archive idle ones, and merge duplicates.",
+    description:
+      "Free Chrome and Edge extension. Pins, archive, and settings stay on your device — no account required.",
+    status: "Free" as const,
+    href: "/tabkeeper",
+    highlights: ["Chrome and Edge", "Local-only data", "No account"],
+  },
 ];

@@ -1,3 +1,4 @@
+import { FestiveTree } from "./festive-tree";
 import { contactEmail, siteLinks } from "../lib/site-links";
 
 type SiteFooterProps = {
@@ -11,6 +12,7 @@ export function SiteFooter({
 }: SiteFooterProps) {
   return (
     <footer className="site-footer">
+      <FestiveTree size="footer" />
       <div className="container footer-grid">
         <div>
           <p className="footer-brand">
@@ -46,6 +48,9 @@ export function SiteFooter({
             </li>
             <li>
               <a href={siteLinks.vatCalculator}>VAT calculator</a>
+            </li>
+            <li>
+              <a href={siteLinks.tabkeeper}>TabKeeper</a>
             </li>
             <li>
               <a href={siteLinks.contact}>Contact</a>

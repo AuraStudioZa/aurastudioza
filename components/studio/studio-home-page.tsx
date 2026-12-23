@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { BrandLogo } from "../brand-logo";
+import { FestiveTree } from "../festive-tree";
 import { SiteFooter } from "../site-footer";
 import { SiteHeader } from "../site-header";
 import { siteLinks } from "../../lib/site-links";
@@ -47,15 +48,25 @@ export function StudioHomePage() {
         <section className="studio-hero section">
           <div className="container studio-hero-layout">
             <div className="studio-hero-copy reveal">
+              <p className="eyebrow festive-hero-kicker">Season’s tools for independent work</p>
               <h1 className="display-heading">Practical software for modern independent work.</h1>
               <p className="studio-hero-subheadline">
                 AuraStudioZa builds focused tools that help freelancers and small businesses work
                 faster, look professional, and get paid with less admin.
               </p>
+              <div className="studio-hero-actions">
+                <a className="btn btn-primary" href="#products">
+                  See the products
+                </a>
+                <a className="btn btn-secondary" href={siteLinks.invoicefast}>
+                  Open InvoiceFast
+                </a>
+              </div>
             </div>
             <div className="studio-hero-logo glass-panel">
               <BrandLogo href={null} variant="hero" />
             </div>
+            <FestiveTree size="hero" />
           </div>
         </section>
 
@@ -141,7 +152,11 @@ export function StudioHomePage() {
                     href={tool.href}
                     aria-label={`Open ${tool.name}`}
                   >
-                    {tool.slug === "email-signature" ? "Open generator" : "Open calculator"}
+                    {tool.slug === "email-signature"
+                      ? "Open generator"
+                      : tool.slug === "vat-calculator"
+                        ? "Open calculator"
+                        : "View TabKeeper"}
                   </a>
                 </article>
               ))}
