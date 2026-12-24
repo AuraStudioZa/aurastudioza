@@ -19,7 +19,7 @@ export function Analytics() {
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
               gtag('config', '${gaId}', {
-                linker: { domains: ['aurastudioza.com', 'app.aurastudioza.com', 'logbook.aurastudioza.com'] }
+                linker: { domains: ['aurastudioza.com', 'app.aurastudioza.com', 'logbook.aurastudioza.com', 'expenses.aurastudioza.com'] }
               });
             `}
           </Script>
