@@ -88,7 +88,8 @@ export function AboutPageContent() {
           <h2>Products today</h2>
           <p>
             <a href={siteLinks.invoicefast}>InvoiceFast</a> (invoicing),{" "}
-            <a href={siteLinks.logbook}>Vehicle Logbook</a> (mileage records), plus free utilities and
+            <a href={siteLinks.logbook}>Vehicle Logbook</a> (mileage records),{" "}
+            <a href={siteLinks.expenses}>Expense Report</a> (reimbursement PDFs), plus free utilities and
             upcoming studio tools documented on our <a href={siteLinks.blog}>blog</a>. Questions?{" "}
             <a href={siteLinks.contact}>Contact support</a>.
           </p>

@@ -179,6 +179,23 @@ export default function PrivacyPage() {
         the information you send to respond to your enquiry.
       </p>
 
+      <h2 id="analytics">Analytics and cookies</h2>
+      <p>
+        The studio website uses Google Analytics 4 and Google Search Console to understand visits,
+        search traffic, and whether people move from aurastudioza.com to InvoiceFast or Vehicle
+        Logbook. When product analytics is enabled, InvoiceFast and Vehicle Logbook use the same
+        measurement so a visit can stay one journey across those domains.
+      </p>
+      <p>
+        Google Analytics may set cookies or similar identifiers in your browser. We use this to
+        measure page views and a short list of key actions such as a product click, sign-up, first
+        useful action, and purchase. We do not use Analytics to sell personal information.
+      </p>
+      <p>
+        Free tools and TabKeeper keep the details you enter on your device. TabKeeper does not send
+        browsing data to AuraStudioZa.
+      </p>
+
       <h2>Third-party services</h2>
       <p>Depending on the product you use, processors may include:</p>
       <ul>

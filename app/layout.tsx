@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
 import { Analytics } from "../components/analytics";
+import { FestiveTheme } from "../components/festive-theme";
 import { SiteJsonLd } from "../components/site-json-ld";
 import { brandAssets, brandOpenGraphImage } from "../lib/brand-assets";
+import { festiveThemeInitScript } from "../lib/festive-theme";
 import { siteUrl } from "../lib/site-metadata";
 import "./globals.css";
 
@@ -63,6 +65,8 @@ export default function RootLayout({
       <body className={inter.className}>
         <SiteJsonLd />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script dangerouslySetInnerHTML={{ __html: festiveThemeInitScript }} />
+        <FestiveTheme />
         {children}
         <Analytics />
       </body>
