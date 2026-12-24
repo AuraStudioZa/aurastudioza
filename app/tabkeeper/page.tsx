@@ -41,8 +41,10 @@ export default function TabKeeperPage() {
             Privacy policy: <a href={privacyUrl}>{privacyUrl}</a>
           </p>
           <p>
-            Need invoicing or a km log? See <a href={siteLinks.invoicefast}>InvoiceFast</a> and{" "}
-            <a href={siteLinks.logbook}>Vehicle Logbook</a>.
+            Need invoicing, a km log, or expense reports? See{" "}
+            <a href={siteLinks.invoicefast}>InvoiceFast</a>,{" "}
+            <a href={siteLinks.logbook}>Vehicle Logbook</a>, and{" "}
+            <a href={siteLinks.expenses}>Expense Report</a>.
           </p>
         </div>
       </main>

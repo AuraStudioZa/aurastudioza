@@ -182,9 +182,10 @@ export default function PrivacyPage() {
       <h2 id="analytics">Analytics and cookies</h2>
       <p>
         The studio website uses Google Analytics 4 and Google Search Console to understand visits,
-        search traffic, and whether people move from aurastudioza.com to InvoiceFast or Vehicle
-        Logbook. When product analytics is enabled, InvoiceFast and Vehicle Logbook use the same
-        measurement so a visit can stay one journey across those domains.
+        search traffic, and whether people move from aurastudioza.com to InvoiceFast, Vehicle
+        Logbook, or Expense Report. When product analytics is enabled, InvoiceFast, Vehicle
+        Logbook, and Expense Report use the same measurement so a visit can stay one journey
+        across those domains.
       </p>
       <p>
         Google Analytics may set cookies or similar identifiers in your browser. We use this to
