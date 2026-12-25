@@ -552,7 +552,6 @@ h3 {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-soft);
   overflow: hidden;
-  line-height: 0;
 }
 
 .hero-screenshot img {
