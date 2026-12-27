@@ -244,7 +244,7 @@ export function VatCalculatorPage() {
                 </fieldset>
               </div>
 
-              <div className="sig-preview-wrap">
+              <div className="sig-preview-wrap vat-preview-wrap">
                 <div className="sig-preview-header">
                   <h2 className="sig-panel-title">Breakdown</h2>
                   <button

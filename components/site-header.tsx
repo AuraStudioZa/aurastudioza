@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { BrandLogo } from "./brand-logo";
+import { SiteNav } from "./site-nav";
 import { ThemeToggle } from "./theme-toggle";
 import { siteLinks } from "../lib/site-links";
 
@@ -22,15 +23,7 @@ export function SiteHeader({ actions }: SiteHeaderProps) {
     <header className="site-header glass-panel">
       <div className="container nav-wrap">
         <BrandLogo href={siteLinks.home} variant="compact" />
-        <nav aria-label="Main navigation">
-          <ul className="nav-links">
-            {mainNavLinks.map((link) => (
-              <li key={link.href}>
-                <a href={link.href}>{link.label}</a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <SiteNav links={mainNavLinks} />
         <div className="nav-actions">
           <ThemeToggle />
           {actions}
