@@ -237,6 +237,7 @@ a {
   justify-content: space-between;
   min-height: 76px;
   gap: var(--space-3);
+  min-width: 0;
 }
 
 .brand {
@@ -401,7 +402,9 @@ a {
 
 .nav-actions {
   display: flex;
+  flex-shrink: 0;
   gap: var(--space-2);
+  margin-left: auto;
 }
 
 .btn {
@@ -1086,10 +1089,6 @@ h3 {
 }
 
 @media (min-width: 768px) {
-  .nav-links {
-    display: inline-flex;
-  }
-
   .hero-grid {
     grid-template-columns: 1.05fr 1fr;
     align-items: center;
@@ -1130,6 +1129,13 @@ h3 {
 @media (min-width: 1024px) {
   .feature-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Full header links need more than tablet width once Sign In / Start trial are present. */
+@media (min-width: 1120px) {
+  .nav-links {
+    display: inline-flex;
   }
 }
 
