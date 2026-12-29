@@ -61,6 +61,9 @@ export function SiteFooter({
             <li>
               <a href={siteLinks.terms}>Terms</a>
             </li>
+            <li>
+              <a href={siteLinks.refund}>Refund</a>
+            </li>
             {showSupport ? (
               <li>
                 <a href={`mailto:${contactEmail}`}>Support</a>

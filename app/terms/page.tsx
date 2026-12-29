@@ -143,7 +143,8 @@ export default function TermsPage() {
       <p>
         You may request a full refund within <strong>14 days</strong> of your initial Pro purchase by emailing
         support with your account email and purchase date. Refunds are not available for the free trial itself.
-        After 14 days, fees are non-refundable except where required by law.
+        After 14 days, fees are non-refundable except where required by law. See our{" "}
+        <a href="/refund">Refund Policy</a>.
       </p>
       <h3>Cancellation</h3>
       <p>
@@ -168,7 +169,8 @@ export default function TermsPage() {
         <li>
           <strong>Trial and subscription:</strong> {LOGBOOK_PRICING.trial}, then{" "}
           {LOGBOOK_PRICING.monthlyInclVat}/month incl. VAT (monthly billing via Lemon Squeezy; checkout may
-          show USD). Refunds follow the payment provider&apos;s policy.
+          show USD). Refunds follow the payment provider&apos;s policy. See our{" "}
+          <a href="/refund">Refund Policy</a>.
         </li>
         <li>
           <strong>Cancellation:</strong> Use Settings → Manage billing in the app or email support. Access
@@ -220,7 +222,8 @@ export default function TermsPage() {
       <h3>Subscriptions, cancellation, and refunds</h3>
       <p>
         Same terms as InvoiceFast above: paid plans billed via Lemon Squeezy, 14-day refund window
-        on initial purchase, cancellation stops future charges with access until end of period.
+        on initial purchase, cancellation stops future charges with access until end of period. See
+        our <a href="/refund">Refund Policy</a>.
       </p>
 
       <h2 id="free-tools">Free tools (aurastudioza.com)</h2>
