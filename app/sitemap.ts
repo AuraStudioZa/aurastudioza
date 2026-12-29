@@ -61,6 +61,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.4,
     },
     {
+      url: "https://aurastudioza.com/refund",
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.4,
+    },
+    {
       url: "https://aurastudioza.com/email-signature",
       lastModified,
       changeFrequency: "monthly",

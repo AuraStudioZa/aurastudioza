@@ -27,6 +27,7 @@ export const siteLinks = {
   /** Canonical studio legal pages (marketing site). */
   privacy: "/privacy",
   terms: "/terms",
+  refund: "/refund",
   contact: "/contact",
 } as const;
 
