@@ -161,7 +161,7 @@ export const signatureFaqs = [
       logoImageGuidance.corporate,
   },
   {
-    question: "Why do I paste an image URL instead of uploading?",
+    question: "When should I use an image URL instead of uploading?",
     answer:
       "A public https link lets recipients' mail apps load your logo from the web. Use this if you do not want an embedded image, or if corporate filters block embedded logos. Host on your website, Canva, or cloud storage with a direct .png or .jpg link.",
   },

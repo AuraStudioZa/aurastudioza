@@ -126,10 +126,10 @@ export function StudioHomePage() {
           <div className="container">
             <div className="section-heading reveal">
               <p className="eyebrow">Free tools</p>
-              <h2 className="display-heading display-heading-sm">Useful utilities, no sign-up</h2>
+              <h2 className="display-heading display-heading-sm">Free helpers, no account</h2>
               <p className="section-lead">
-                Small helpers from AuraStudioZa — free to use in your browser. More will appear here
-                as we ship them.
+                Small helpers from AuraStudioZa — free to use, with no account required. More will
+                appear here as we ship them.
               </p>
             </div>
             <div className="free-tools-grid">

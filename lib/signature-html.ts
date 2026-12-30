@@ -38,7 +38,7 @@ export const defaultSignatureFields: SignatureFields = {
   linkedIn: "",
   instagram: "",
   facebook: "",
-  includeInvoiceFastLine: true,
+  includeInvoiceFastLine: false,
   invoiceFastUrl: "https://app.aurastudioza.com/sign-up",
 };
 

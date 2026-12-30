@@ -156,8 +156,8 @@ export const templateFieldConfig: Record<SignatureTemplate, TemplateFieldConfig>
   },
 };
 
-export function defaultIncludeInvoiceFast(template: SignatureTemplate): boolean {
-  return templateFieldConfig[template].invoiceFastOption;
+export function defaultIncludeInvoiceFast(_template: SignatureTemplate): boolean {
+  return false;
 }
 
 export function imageProcessModeForTemplate(

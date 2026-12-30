@@ -1,6 +1,6 @@
 import { VAT_JURISDICTIONS, getJurisdiction, type VatJurisdiction } from "./vat-jurisdictions";
 
-/** Common IANA timezones → jurisdiction id (subset; locale is tried first). */
+/** Common IANA timezones → jurisdiction id (subset; timezone is tried first). */
 const TIMEZONE_TO_JURISDICTION: Record<string, string> = {
   "Africa/Johannesburg": "ZA",
   "Africa/Nairobi": "KE",
@@ -62,16 +62,24 @@ const TIMEZONE_TO_JURISDICTION: Record<string, string> = {
 
 const KNOWN_IDS = new Set(VAT_JURISDICTIONS.map((j) => j.id));
 
-function detectFromBrowserLocale(): string | null {
-  if (typeof navigator === "undefined") return null;
+/**
+ * Best-effort country guess from timezone, then browser locale.
+ * Timezone wins so a South African device with a UK language still opens on ZA.
+ * No GPS, no IP lookup, no permission prompt — approximate only.
+ */
+export function detectJurisdictionId(input: {
+  languages?: string[];
+  timeZone?: string | null;
+}): string | null {
+  const timeZone = input.timeZone?.trim();
+  if (timeZone) {
+    const exact = TIMEZONE_TO_JURISDICTION[timeZone];
+    if (exact) return exact;
+    if (timeZone.startsWith("Australia/")) return "AU";
+    if (timeZone.startsWith("Pacific/Auckland")) return "NZ";
+  }
 
-  const languages = navigator.languages?.length
-    ? [...navigator.languages]
-    : navigator.language
-      ? [navigator.language]
-      : [];
-
-  for (const lang of languages) {
+  for (const lang of input.languages ?? []) {
     const segment = lang.split("-")[1]?.toUpperCase();
     if (segment && KNOWN_IDS.has(segment)) {
       return segment;
@@ -81,31 +89,27 @@ function detectFromBrowserLocale(): string | null {
   return null;
 }
 
-function detectFromTimezone(): string | null {
-  if (typeof Intl === "undefined") return null;
+export function detectJurisdictionFromBrowser(): string | null {
+  const languages =
+    typeof navigator === "undefined"
+      ? []
+      : navigator.languages?.length
+        ? [...navigator.languages]
+        : navigator.language
+          ? [navigator.language]
+          : [];
 
+  let timeZone: string | null = null;
   try {
-    const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    if (!timeZone) return null;
-
-    const exact = TIMEZONE_TO_JURISDICTION[timeZone];
-    if (exact) return exact;
-
-    if (timeZone.startsWith("Australia/")) return "AU";
-    if (timeZone.startsWith("Pacific/Auckland")) return "NZ";
+    timeZone =
+      typeof Intl === "undefined"
+        ? null
+        : Intl.DateTimeFormat().resolvedOptions().timeZone ?? null;
   } catch {
-    return null;
+    timeZone = null;
   }
 
-  return null;
-}
-
-/**
- * Best-effort country guess from browser locale + timezone.
- * No GPS, no IP lookup, no permission prompt — approximate only.
- */
-export function detectJurisdictionFromBrowser(): string | null {
-  return detectFromBrowserLocale() ?? detectFromTimezone();
+  return detectJurisdictionId({ languages, timeZone });
 }
 
 /** Shown on focus before the user types — not the full list. */

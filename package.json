@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --experimental-strip-types scripts/test-festive-theme.mjs",
+    "test": "node --experimental-strip-types scripts/test-festive-theme.mjs && node --experimental-strip-types scripts/test-vat-country.mjs && node --experimental-strip-types --import ./scripts/register-ts.mjs scripts/test-vat-calculator.mjs",
     "export:logo": "node scripts/export-brand-png.mjs",
     "optimize:logbook-preview": "node scripts/optimize-logbook-preview.mjs"
   },
