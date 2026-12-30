@@ -5,7 +5,9 @@ import {
   breakdownSummary,
   calculateVat,
   clampVatRate,
+  convertAmountForMode,
   currencySymbol,
+  formatAmountInput,
   formatMoney,
   formatVatRateLabel,
   parseAmountInput,
@@ -57,7 +59,7 @@ export function VatCalculatorPage() {
 
     if (detectedId !== DEFAULT_JURISDICTION_ID) {
       setDetectNote(
-        `We pre-selected ${detected.label} from your browser locale or timezone — change if you need another country.`
+        `We pre-selected ${detected.label} from your timezone or browser locale — change if you need another country.`
       );
     }
   }, []);
@@ -160,6 +162,9 @@ export function VatCalculatorPage() {
                     Standard {jurisdiction.taxName}: {standardRateLabel}% · {jurisdiction.currency}{" "}
                     ({symbol})
                   </p>
+                  {jurisdiction.rateNote ? (
+                    <p className="sig-hint">{jurisdiction.rateNote}</p>
+                  ) : null}
                 </fieldset>
 
                 <fieldset className="sig-form-section">
@@ -176,7 +181,19 @@ export function VatCalculatorPage() {
                         type="button"
                         className={`sig-toggle-btn${inputMode === mode ? " active" : ""}`}
                         onMouseDown={(e) => e.preventDefault()}
-                        onClick={() => setInputMode(mode)}
+                        onClick={() => {
+                          if (mode === inputMode) return;
+                          const parsed = parseAmountInput(amountInput);
+                          if (parsed !== null) {
+                            setAmountInput(
+                              formatAmountInput(
+                                convertAmountForMode(parsed, vatRate, inputMode, mode)
+                              )
+                            );
+                          }
+                          setInputMode(mode);
+                          setCopyStatus(null);
+                        }}
                       >
                         {label}
                       </button>
@@ -203,7 +220,11 @@ export function VatCalculatorPage() {
                       setAmountInput(e.target.value);
                       setCopyStatus(null);
                     }}
-                    placeholder="115.00"
+                    placeholder={
+                      inputMode === "inclusive"
+                        ? formatAmountInput(115)
+                        : formatAmountInput(100)
+                    }
                   />
                   {amountError ? <p className="sig-error">{amountError}</p> : null}
 
@@ -232,14 +253,16 @@ export function VatCalculatorPage() {
                     >
                       {standardRateLabel}% (standard)
                     </button>
-                    <button
-                      type="button"
-                      className={`sig-toggle-btn${clampVatRate(vatRate) === 0 ? " active" : ""}`}
-                      onMouseDown={(e) => e.preventDefault()}
-                      onClick={() => setVatRateInput("0")}
-                    >
-                      0% (zero-rated)
-                    </button>
+                    {jurisdiction.standardVatRate === 0 ? null : (
+                      <button
+                        type="button"
+                        className={`sig-toggle-btn${clampVatRate(vatRate) === 0 ? " active" : ""}`}
+                        onMouseDown={(e) => e.preventDefault()}
+                        onClick={() => setVatRateInput("0")}
+                      >
+                        0% (zero-rated)
+                      </button>
+                    )}
                   </div>
                 </fieldset>
               </div>

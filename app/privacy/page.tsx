@@ -194,7 +194,7 @@ export default function PrivacyPage() {
       </p>
       <p>
         Free tools and TabKeeper keep the details you enter on your device. TabKeeper does not send
-        browsing data to AuraStudioZa.
+        browsing data to AuraStudioZa or other servers.
       </p>
 
       <h2>Third-party services</h2>

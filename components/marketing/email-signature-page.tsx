@@ -54,7 +54,7 @@ const initialForm: FormState = {
   linkedIn: defaultSignatureFields.linkedIn,
   instagram: defaultSignatureFields.instagram,
   facebook: defaultSignatureFields.facebook,
-  includeInvoiceFastLine: true,
+  includeInvoiceFastLine: false,
 };
 
 function Header() {

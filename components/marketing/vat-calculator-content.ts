@@ -15,7 +15,7 @@ export const vatFaqs = [
   {
     question: "Which countries and currencies are supported?",
     answer:
-      "Type in the country field to search by name, code (e.g. ZA, GB), or currency (EUR, USD). We also try to pre-select your country from browser locale or timezone — no GPS or permission needed. Standard rates are editable.",
+      "Type in the country field to search by name, code (e.g. ZA, GB), or currency (EUR, USD). We also try to pre-select your country from timezone, then browser locale — no GPS or permission needed. Amounts can use 1,234.56 or 1.234,56. Standard rates are editable, and some countries show a note when one national rate cannot cover the local tax.",
   },
   {
     question: "When do I use excl. VAT vs incl. VAT?",

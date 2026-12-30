@@ -14,11 +14,57 @@ export type VatBreakdown = {
 };
 
 export function parseAmountInput(value: string): number | null {
-  const cleaned = value.replace(/\s/g, "").replace(/,/g, ".");
-  if (!cleaned) return null;
+  const trimmed = value.trim();
+  if (!trimmed) return null;
+
+  let cleaned = trimmed.replace(/\s/g, "").replace(/[^\d.,-]/g, "");
+  if (!cleaned || cleaned === "-" || cleaned === "." || cleaned === ",") return null;
+  if (cleaned.startsWith("-")) return null;
+
+  const lastComma = cleaned.lastIndexOf(",");
+  const lastDot = cleaned.lastIndexOf(".");
+
+  if (lastComma !== -1 && lastDot !== -1) {
+    cleaned =
+      lastComma > lastDot
+        ? cleaned.replace(/\./g, "").replace(",", ".")
+        : cleaned.replace(/,/g, "");
+  } else if (lastComma !== -1) {
+    const commaCount = cleaned.split(",").length - 1;
+    if (commaCount > 1) {
+      cleaned = cleaned.replace(/,/g, "");
+    } else {
+      const [whole, fraction = ""] = cleaned.split(",");
+      cleaned = fraction.length === 3 ? `${whole}${fraction}` : `${whole}.${fraction}`;
+    }
+  } else if ((cleaned.match(/\./g) || []).length > 1) {
+    const parts = cleaned.split(".");
+    const last = parts.pop() ?? "";
+    cleaned = last.length === 3 ? `${parts.join("")}${last}` : `${parts.join("")}.${last}`;
+  }
+
+  if (!/^\d+(\.\d*)?$/.test(cleaned)) return null;
   const parsed = Number(cleaned);
   if (!Number.isFinite(parsed) || parsed < 0) return null;
   return parsed;
+}
+
+export function formatAmountInput(amount: number): string {
+  if (!Number.isFinite(amount)) return "";
+  const rounded = Math.round(amount * 100) / 100;
+  return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(2);
+}
+
+export function convertAmountForMode(
+  amount: number,
+  vatRate: number,
+  from: VatInputMode,
+  to: VatInputMode
+): number {
+  if (from === to) return amount;
+  const breakdown = calculateVat(amount, vatRate, from);
+  const converted = to === "inclusive" ? breakdown.amountInclVat : breakdown.amountExclVat;
+  return Math.round(converted * 100) / 100;
 }
 
 export function clampVatRate(rate: number, fallback = DEFAULT_ZA_VAT_RATE): number {
