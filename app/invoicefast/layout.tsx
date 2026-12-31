@@ -35,7 +35,7 @@ export default function InvoiceFastLayout({
           name: "InvoiceFast",
           description:
             "Professional invoice generator for South African freelancers with VAT-inclusive ZAR, PDF export, WhatsApp share, and subscription plans.",
-          url: "https://app.aurastudioza.com",
+          url: "https://invoice.aurastudioza.com",
           price: 79,
         })}
       />
