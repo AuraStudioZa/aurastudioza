@@ -1688,6 +1688,10 @@ h3 {
     gap: var(--space-4);
   }
 
+  .studio-hero-copy {
+    order: -3;
+  }
+
   .studio-hero-logo {
     order: -1;
     padding: var(--space-3);

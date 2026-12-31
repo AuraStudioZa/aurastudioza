@@ -313,11 +313,11 @@ export function VatCalculatorPage() {
               <div className="tool-product-promo-copy">
                 <p className="eyebrow">Need invoices too?</p>
                 <h2 className="tool-product-promo-title">
-                  Send professional ZAR invoices with VAT on the PDF
+                  Put those VAT amounts on a professional invoice
                 </h2>
                 <p className="tool-product-promo-text">
-                  InvoiceFast — VAT-inclusive line items, bank details on every PDF, email to
-                  clients, and a 14-day Pro trial. From R79/mo incl. VAT after trial.
+                  InvoiceFast turns the same ZAR totals into a client PDF with bank details. Start
+                  a 14-day Pro trial, no card required. Then R79/mo incl. VAT.
                 </p>
                 <ul className="tool-product-promo-points">
                   <li>VAT-inclusive ZAR totals</li>
@@ -327,7 +327,7 @@ export function VatCalculatorPage() {
               </div>
               <div className="tool-product-promo-actions">
                 <a className="btn btn-primary btn-lg" href={vatCalculatorLinks.signup}>
-                  Start free trial
+                  Start InvoiceFast trial
                 </a>
                 <a className="btn btn-secondary" href={vatCalculatorLinks.invoicefast}>
                   View InvoiceFast

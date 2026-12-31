@@ -5,8 +5,13 @@ import { BrandLogo } from "../brand-logo";
 import { FestiveTree } from "../festive-tree";
 import { SiteFooter } from "../site-footer";
 import { SiteHeader } from "../site-header";
-import { siteLinks } from "../../lib/site-links";
+import { appLinks, siteLinks, withUtm } from "../../lib/site-links";
 import { freeTools, products } from "./content";
+
+const studioHomeTrialHref = withUtm(appLinks.signup, {
+  medium: "marketing",
+  campaign: "studio-home",
+});
 
 export function StudioHomePage() {
   useEffect(() => {
@@ -52,16 +57,21 @@ export function StudioHomePage() {
               <h1 className="display-heading">Practical software for modern independent work.</h1>
               <p className="studio-hero-subheadline">
                 AuraStudioZa builds focused tools that help freelancers and small businesses work
-                faster, look professional, and get paid with less admin.
+                faster, look professional, and get paid with less admin. Start with InvoiceFast:
+                create a professional invoice, then keep the PDF and payment details in your
+                account.
               </p>
               <div className="studio-hero-actions">
-                <a className="btn btn-primary" href="#products">
+                <a className="btn btn-primary" href={studioHomeTrialHref}>
+                  Start InvoiceFast trial
+                </a>
+                <a className="btn btn-secondary" href="#products">
                   See the products
                 </a>
-                <a className="btn btn-secondary" href={siteLinks.invoicefast}>
-                  Open InvoiceFast
-                </a>
               </div>
+              <p className="studio-hero-subheadline">
+                14-day Pro trial, no card required. Then R79/month incl. VAT.
+              </p>
             </div>
             <div className="studio-hero-logo glass-panel">
               <BrandLogo href={null} variant="hero" />
@@ -98,9 +108,20 @@ export function StudioHomePage() {
                       <li key={item}>{item}</li>
                     ))}
                   </ul>
-                  <a className="btn btn-primary" href={product.href}>
-                    View {product.name}
-                  </a>
+                  {product.slug === "invoicefast" ? (
+                    <div className="studio-hero-actions">
+                      <a className="btn btn-primary" href={studioHomeTrialHref}>
+                        Start trial
+                      </a>
+                      <a className="btn btn-secondary" href={product.href}>
+                        View InvoiceFast
+                      </a>
+                    </div>
+                  ) : (
+                    <a className="btn btn-primary" href={product.href}>
+                      View {product.name}
+                    </a>
+                  )}
                 </article>
               ))}
             </div>
@@ -128,8 +149,8 @@ export function StudioHomePage() {
               <p className="eyebrow">Free tools</p>
               <h2 className="display-heading display-heading-sm">Free helpers, no account</h2>
               <p className="section-lead">
-                Small helpers from AuraStudioZa — free to use, with no account required. More will
-                appear here as we ship them.
+                Small helpers from AuraStudioZa — free to use, with no account required. After a
+                VAT check or email signature, you can start an InvoiceFast trial.
               </p>
             </div>
             <div className="free-tools-grid">

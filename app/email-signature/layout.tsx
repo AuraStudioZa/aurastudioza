@@ -3,12 +3,14 @@ import { JsonLd, faqPageJsonLd, softwareApplicationJsonLd } from "../../componen
 import { signatureFaqs } from "../../components/marketing/email-signature-content";
 
 export const metadata = pageMetadata({
-  title: "Free Email Signature Generator",
+  title: "Free Email Signature Generator for Gmail and Outlook",
   description:
-    "Free small business email signature generator for SA freelancers. Build HTML signatures, copy into Gmail, Outlook, or Spacemail — no sign-up required.",
+    "Free email signature generator from AuraStudioZa. Build an HTML signature, copy it into Gmail, Outlook, or Spacemail — no sign-up required.",
   path: "/email-signature",
   keywords: [
     "free email signature generator",
+    "free email signature",
+    "email signature free",
     "HTML email signature South Africa",
     "Gmail signature template freelancer",
     "Outlook signature copy paste",

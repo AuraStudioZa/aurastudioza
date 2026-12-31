@@ -26,7 +26,7 @@ const themeInitScript = `
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "AuraStudioZa — Practical Software for Freelancers and Small Business",
+    default: "AuraStudioZa — InvoiceFast and SA Freelancer Tools",
     template: "%s | AuraStudioZa",
   },
   description:

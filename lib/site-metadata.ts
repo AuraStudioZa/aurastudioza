@@ -64,15 +64,16 @@ export function pageMetadata({
 
 export const homePageMetadata: Metadata = {
   title: {
-    absolute: "AuraStudioZa — SA Freelancer & Small Business Tools",
+    absolute: "AuraStudioZa — InvoiceFast and SA Freelancer Tools",
   },
   description:
-    "InvoiceFast invoicing, Vehicle Logbook km tracking, Expense Report PDFs, and free tools for SA freelancers — VAT calculator, email signatures, ZAR pricing.",
+    "AuraStudioZa builds InvoiceFast invoicing, Vehicle Logbook, and Expense Report for South African freelancers. Start a 14-day InvoiceFast trial. Free VAT calculator and email signature tools.",
   keywords: [
     "AuraStudioZa",
+    "InvoiceFast",
     "freelancer software South Africa",
     "small business tools SA",
-    "studio home InvoiceFast logbook expense report",
+    "invoice generator South Africa",
     "expense report generator South Africa",
     "free VAT calculator",
     "email signature generator",
@@ -81,9 +82,9 @@ export const homePageMetadata: Metadata = {
   ],
   alternates: { canonical: siteUrl },
   openGraph: {
-    title: "AuraStudioZa — SA Freelancer & Small Business Tools",
+    title: "AuraStudioZa — InvoiceFast and SA Freelancer Tools",
     description:
-      "InvoiceFast invoicing, Vehicle Logbook km tracking, Expense Report PDFs, and free tools for SA freelancers — VAT calculator, email signatures, ZAR pricing.",
+      "AuraStudioZa builds InvoiceFast invoicing, Vehicle Logbook, and Expense Report for South African freelancers. Start a 14-day InvoiceFast trial. Free VAT calculator and email signature tools.",
     url: siteUrl,
     siteName: "AuraStudioZa",
     type: "website",
@@ -91,9 +92,9 @@ export const homePageMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AuraStudioZa — SA Freelancer & Small Business Tools",
+    title: "AuraStudioZa — InvoiceFast and SA Freelancer Tools",
     description:
-      "InvoiceFast invoicing, Vehicle Logbook km tracking, Expense Report PDFs, and free tools for SA freelancers — VAT calculator, email signatures, ZAR pricing.",
+      "AuraStudioZa builds InvoiceFast invoicing, Vehicle Logbook, and Expense Report for South African freelancers. Start a 14-day InvoiceFast trial. Free VAT calculator and email signature tools.",
     images: [brandOpenGraphImage.url],
   },
 };
