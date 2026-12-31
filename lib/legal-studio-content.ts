@@ -1,6 +1,6 @@
 import { contactEmail } from "./site-links";
 
-export const LEGAL_LAST_UPDATED = "22 December 2026";
+export const LEGAL_LAST_UPDATED = "31 December 2026";
 
 export const TERMS_LAST_UPDATED = "31 December 2026";
 

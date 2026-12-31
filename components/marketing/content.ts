@@ -102,7 +102,7 @@ export const plans = {
       "CSV export from invoice history",
     ],
     footnote:
-      "Billed via Lemon Squeezy. Cancel anytime from the billing portal in the app.",
+      "Billed via Paddle. Cancel anytime from the billing portal in the app.",
     cta: "Upgrade to Pro",
   },
 };
@@ -141,7 +141,7 @@ export const faqs = [
   {
     question: "Can I cancel Pro at any time?",
     answer:
-      "Yes. Cancel from the Lemon billing portal (Manage subscription in the app). Pro stays active until the end of your billing period.",
+      "Yes. Cancel from the Paddle billing portal (Manage subscription in the app). Pro stays active until the end of your billing period.",
   },
   {
     question: "Is the 14-day trial the same as the 14-day refund?",
