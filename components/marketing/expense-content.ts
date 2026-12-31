@@ -64,7 +64,7 @@ export const expenseFaqs = [
   {
     question: "How much does Pro cost?",
     answer:
-      "R49/month incl. VAT after your trial. Lemon checkout may show USD on your card statement.",
+      "R49/month incl. VAT after your trial. Checkout is in ZAR through Paddle.",
   },
   {
     question: "How is this different from InvoiceFast?",

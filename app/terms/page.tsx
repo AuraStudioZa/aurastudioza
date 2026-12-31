@@ -141,8 +141,8 @@ export default function TermsPage() {
       </p>
       <h3>Subscriptions and payments</h3>
       <p>
-        Paid plans are billed through Lemon Squeezy. Advertised pricing is {limits.proPriceInclVat} per month
-        including VAT where shown on checkout. Your bank may add foreign-exchange or card fees. You authorise
+        Paid plans are billed through Paddle. Advertised pricing is {limits.proPriceInclVat} per month
+        including VAT where shown on checkout. Your bank may add card fees. You authorise
         recurring charges until you cancel.
       </p>
       <h3>Refunds (paid subscriptions only)</h3>
@@ -174,8 +174,8 @@ export default function TermsPage() {
         </li>
         <li>
           <strong>Trial and subscription:</strong> {LOGBOOK_PRICING.trial}, then{" "}
-          {LOGBOOK_PRICING.monthlyInclVat}/month incl. VAT (monthly billing via Lemon Squeezy; checkout may
-          show USD). Refunds follow the payment provider&apos;s policy. See our{" "}
+          {LOGBOOK_PRICING.monthlyInclVat}/month incl. VAT (monthly billing via Paddle; checkout
+          shows ZAR including VAT). Refunds follow the payment provider&apos;s policy. See our{" "}
           <a href="/refund">Refund Policy</a>.
         </li>
         <li>
@@ -215,8 +215,8 @@ export default function TermsPage() {
           {EXPENSE_LIMITS.proSavedReports} saved reports. When you save a new report beyond that
           limit, the oldest saved report is permanently removed (not recoverable in the app).
           Download PDFs if you need long-term records.{" "}
-          {EXPENSE_LIMITS.proPriceInclVat}/month incl. VAT (monthly billing via Lemon Squeezy;
-          checkout may show USD).
+          {EXPENSE_LIMITS.proPriceInclVat}/month incl. VAT (monthly billing via Paddle;
+          checkout shows ZAR including VAT).
         </li>
       </ul>
       <h3>Accuracy and compliance</h3>
@@ -227,7 +227,7 @@ export default function TermsPage() {
       </p>
       <h3>Subscriptions, cancellation, and refunds</h3>
       <p>
-        Same terms as InvoiceFast above: paid plans billed via Lemon Squeezy, 14-day refund window
+        Same terms as InvoiceFast above: paid plans billed via Paddle, 14-day refund window
         on initial purchase, cancellation stops future charges with access until end of period. See
         our <a href="/refund">Refund Policy</a>.
       </p>

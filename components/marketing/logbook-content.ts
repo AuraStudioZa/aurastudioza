@@ -58,7 +58,7 @@ export const logbookFaqs = [
   {
     question: "How much does it cost?",
     answer:
-      "R89/month incl. VAT after a 1 calendar-month app trial. Lemon checkout may show USD on your card statement.",
+      "R89/month incl. VAT after a 1 calendar-month app trial. Checkout is in ZAR through Paddle.",
   },
   {
     question: "Do I need internet?",

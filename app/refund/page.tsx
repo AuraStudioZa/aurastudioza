@@ -28,7 +28,7 @@ export const metadata = pageMetadata({
 export default function RefundPage() {
   return (
     <LegalPageShell title="Refund Policy">
-      <p className="legal-updated">Last updated: 29 December 2026</p>
+      <p className="legal-updated">Last updated: 31 December 2026</p>
       <p>
         This Refund Policy explains how refunds and cancellations work for paid plans from{" "}
         {STUDIO_LEGAL_NAME} (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;). It sits alongside our{" "}
@@ -52,7 +52,7 @@ export default function RefundPage() {
       <h2 id="invoicefast">InvoiceFast</h2>
       <p>
         InvoiceFast Pro is {INVOICEFAST_LIMITS.proPriceInclVat} per month including VAT where shown on
-        checkout. Paid plans are billed through Lemon Squeezy.
+        checkout. Paid plans are billed through Paddle.
       </p>
       <p>
         You may request a full refund within <strong>14 days</strong> of your initial Pro purchase.
@@ -63,14 +63,14 @@ export default function RefundPage() {
       <h2 id="expense-report">Expense Report</h2>
       <p>
         Expense Report Pro is {EXPENSE_LIMITS.proPriceInclVat} per month including VAT. Paid plans are
-        billed through Lemon Squeezy. Refunds follow the same 14-day window as InvoiceFast: a full
+        billed through Paddle. Refunds follow the same 14-day window as InvoiceFast: a full
         refund on the initial paid purchase if you ask within 14 days, and no refund of the free trial.
       </p>
 
       <h2 id="vehicle-logbook">Vehicle Logbook</h2>
       <p>
         Vehicle Logbook is {LOGBOOK_PRICING.monthlyInclVat} per month including VAT after{" "}
-        {LOGBOOK_PRICING.trial}. Monthly billing is through Lemon Squeezy; checkout may show USD.
+        {LOGBOOK_PRICING.trial}. Monthly billing is through Paddle; checkout shows ZAR including VAT.
         Refunds follow the payment provider&apos;s policy. Contact support if you need help with a
         Logbook refund or billing question.
       </p>

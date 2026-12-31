@@ -103,7 +103,7 @@ export default function PrivacyPage() {
           <strong>Usage data</strong> — invoice counts and subscription status to enforce plan limits.
         </li>
         <li>
-          <strong>Payment metadata</strong> — subscription status from Lemon Squeezy (we do not store full
+          <strong>Payment metadata</strong> — subscription status from Paddle (we do not store full
           card numbers).
         </li>
       </ul>
@@ -126,7 +126,7 @@ export default function PrivacyPage() {
           Supabase and cached in IndexedDB on your device for offline use.
         </li>
         <li>
-          <strong>Subscription status</strong> — plan active/cancelled and renewal dates (Lemon Squeezy).
+          <strong>Subscription status</strong> — plan active/cancelled and renewal dates (Paddle).
         </li>
       </ul>
       <p>
@@ -151,7 +151,7 @@ export default function PrivacyPage() {
           <strong>Usage data</strong> — report counts and subscription status to enforce plan limits.
         </li>
         <li>
-          <strong>Payment metadata</strong> — subscription status from Lemon Squeezy (we do not store
+          <strong>Payment metadata</strong> — subscription status from Paddle (we do not store
           full card numbers).
         </li>
       </ul>
@@ -208,7 +208,10 @@ export default function PrivacyPage() {
           Report)
         </li>
         <li>
-          <strong>Lemon Squeezy</strong> — subscriptions and payments
+          <strong>Paddle</strong> — subscriptions and payments
+        </li>
+        <li>
+          <strong>Lemon Squeezy</strong> — billing for subscriptions that started before Paddle
         </li>
         <li>
           <strong>Resend</strong> — transactional email (InvoiceFast)
