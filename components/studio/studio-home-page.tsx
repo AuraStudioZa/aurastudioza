@@ -48,7 +48,7 @@ export function StudioHomePage() {
         <section className="studio-hero section">
           <div className="container studio-hero-layout">
             <div className="studio-hero-copy reveal">
-              <p className="eyebrow festive-hero-kicker">Season’s tools for independent work</p>
+              <p className="eyebrow studio-hero-kicker">South African tools for independent work</p>
               <h1 className="display-heading">Practical software for modern independent work.</h1>
               <p className="studio-hero-subheadline">
                 AuraStudioZa builds focused tools that help freelancers and small businesses work

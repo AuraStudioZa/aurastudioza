@@ -2836,13 +2836,9 @@ h3 {
 }
 
 
-.festive-hero-kicker {
-  display: none;
-  margin: 0 0 0.7rem;
-}
-
-[data-festive="on"] .festive-hero-kicker {
+.studio-hero-kicker {
   display: inline-block;
+  margin: 0 0 0.7rem;
 }
 
 .studio-hero-actions {

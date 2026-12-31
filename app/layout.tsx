@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | AuraStudioZa",
   },
   description:
-    "AuraStudioZa builds focused tools for modern independent work. Explore InvoiceFast and future products from one studio.",
+    "AuraStudioZa builds focused tools for modern independent work. Explore InvoiceFast, Vehicle Logbook, Expense Report, and free tools from one studio.",
   alternates: { canonical: siteUrl },
   icons: {
     icon: [
