@@ -2,6 +2,8 @@ import { contactEmail } from "./site-links";
 
 export const LEGAL_LAST_UPDATED = "22 December 2026";
 
+export const TERMS_LAST_UPDATED = "31 December 2026";
+
 export const STUDIO_LEGAL_NAME = "AuraStudioZa";
 
 /** InvoiceFast plan limits — keep in sync with Invoice Generator usage-constants. */
