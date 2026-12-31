@@ -1,9 +1,9 @@
 import { pageMetadata } from "../../lib/site-metadata";
 
 export const metadata = pageMetadata({
-  title: "VAT & GST Calculator",
+  title: "Free VAT Calculator South Africa — Incl. and Excl.",
   description:
-    "Free VAT and GST calculator for 40+ countries — convert between tax-inclusive and tax-exclusive amounts. Currency and standard rate update by country.",
+    "Free VAT calculator from AuraStudioZa. Convert VAT-inclusive and VAT-exclusive amounts for South Africa and 40+ countries. No sign-up required.",
   path: "/vat-calculator",
   keywords: [
     "VAT calculator",

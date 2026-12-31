@@ -3,13 +3,14 @@ import { JsonLd, faqPageJsonLd, softwareApplicationJsonLd } from "../../componen
 import { logbookFaqs } from "../../components/marketing/logbook-content";
 
 export const metadata = pageMetadata({
-  title: "Vehicle Logbook",
+  title: "Vehicle Logbook App for South Africa",
   description:
-    "Vehicle Logbook — log odometer stops, business vs private km, monthly and tax-year exports. 1 month free, then R89/month incl. VAT.",
+    "Vehicle Logbook app for South Africa: log odometer stops, split business vs private km, and export monthly reports. 1 month free, then R89/month incl. VAT.",
   path: "/logbook",
   keywords: [
     "Vehicle Logbook",
     "vehicle logbook South Africa",
+    "logbook app south africa",
     "business km log South Africa",
     "odometer logbook PWA",
     "company car logbook SA",

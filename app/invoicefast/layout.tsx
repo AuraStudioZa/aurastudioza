@@ -3,9 +3,9 @@ import { JsonLd, faqPageJsonLd, softwareApplicationJsonLd } from "../../componen
 import { faqs } from "../../components/marketing/content";
 
 export const metadata = pageMetadata({
-  title: "InvoiceFast",
+  title: "InvoiceFast — Invoice Generator for SA Freelancers",
   description:
-    "14-day Pro trial, no card. ZAR invoices with VAT, bank details on PDF & WhatsApp share. Then 10 free PDFs/mo or R79/mo incl. VAT for unlimited exports.",
+    "InvoiceFast by AuraStudioZa: ZAR invoices with VAT, bank details on PDF, and WhatsApp share. Start a 14-day Pro trial, no card. Then R79/mo incl. VAT.",
   path: "/invoicefast",
   keywords: [
     "InvoiceFast",

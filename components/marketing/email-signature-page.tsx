@@ -643,10 +643,13 @@ export function EmailSignaturePage() {
             <div>
               <p className="eyebrow">Need invoices too?</p>
               <h2>Create professional ZAR invoices in minutes with InvoiceFast.</h2>
-              <p className="cta-subcopy">14-day Pro trial · no card required · from R79/mo incl. VAT</p>
+              <p className="cta-subcopy">
+                After your signature is copied, start a 14-day Pro trial. No card required. Then
+                R79/mo incl. VAT.
+              </p>
             </div>
             <a className="btn btn-primary btn-lg" href={emailSignatureLinks.signup}>
-              Start free trial
+              Start InvoiceFast trial
             </a>
           </div>
         </section>

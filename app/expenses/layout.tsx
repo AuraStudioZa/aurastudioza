@@ -3,9 +3,9 @@ import { JsonLd, faqPageJsonLd, softwareApplicationJsonLd } from "../../componen
 import { expenseFaqs } from "../../components/marketing/expense-content";
 
 export const metadata = pageMetadata({
-  title: "Expense Report Generator — ZAR PDF SA",
+  title: "Expense Report App for SA Contractors",
   description:
-    "Free expense report PDFs in ZAR for SA contractors — 10/mo, WhatsApp share, 14-day Pro trial. Receipts & spreadsheet on Pro from R49/mo incl. VAT.",
+    "Expense Report by AuraStudioZa: ZAR PDF claims for SA contractors, 10 free reports a month, WhatsApp share, and a 14-day Pro trial. Pro is R49/mo incl. VAT.",
   path: "/expenses",
   keywords: [
     "expense report generator South Africa",
