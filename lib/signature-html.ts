@@ -39,7 +39,7 @@ export const defaultSignatureFields: SignatureFields = {
   instagram: "",
   facebook: "",
   includeInvoiceFastLine: false,
-  invoiceFastUrl: "https://app.aurastudioza.com/sign-up",
+  invoiceFastUrl: "https://invoice.aurastudioza.com/sign-up",
 };
 
 function contactInline(fields: SignatureFields, linkColor: string): string {

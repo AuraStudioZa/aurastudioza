@@ -41,7 +41,7 @@ export default function TermsPage() {
       <h2>Products covered</h2>
       <ul>
         <li>
-          <strong>InvoiceFast</strong> — <a href="https://app.aurastudioza.com">app.aurastudioza.com</a>
+          <strong>InvoiceFast</strong> — <a href="https://invoice.aurastudioza.com">invoice.aurastudioza.com</a>
         </li>
         <li>
           <strong>Vehicle Logbook</strong> —{" "}

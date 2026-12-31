@@ -9,7 +9,7 @@ keywords: ["freelancer invoice South Africa", "invoice checklist", "how to invoi
 cta:
   eyebrow: InvoiceFast
   title: Send professional PDF invoices with less admin
-  primaryHref: https://app.aurastudioza.com/sign-up
+  primaryHref: https://invoice.aurastudioza.com/sign-up
   primaryLabel: Start InvoiceFast trial
   secondaryHref: /invoicefast
   secondaryLabel: View features

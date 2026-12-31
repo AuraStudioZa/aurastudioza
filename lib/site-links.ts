@@ -1,5 +1,10 @@
+const configuredAppUrl = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "");
 const appBaseUrl =
-  process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "") || "https://app.aurastudioza.com";
+  !configuredAppUrl ||
+  configuredAppUrl.includes("app.aurastudioza.com") ||
+  configuredAppUrl.includes(".vercel.app")
+    ? "https://invoice.aurastudioza.com"
+    : configuredAppUrl;
 
 const marketingBaseUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://aurastudioza.com";

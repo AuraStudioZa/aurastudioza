@@ -41,7 +41,7 @@ export default function PrivacyPage() {
       <ul>
         <li>
           <strong>InvoiceFast</strong> — invoicing app at{" "}
-          <a href="https://app.aurastudioza.com">app.aurastudioza.com</a>
+          <a href="https://invoice.aurastudioza.com">invoice.aurastudioza.com</a>
         </li>
         <li>
           <strong>Vehicle Logbook</strong> — logbook app at{" "}
