@@ -3,22 +3,24 @@ import { StudioLegalContact } from "../../components/studio-legal-contact";
 import {
   EXPENSE_LIMITS,
   INVOICEFAST_LIMITS,
-  LEGAL_LAST_UPDATED,
   LOGBOOK_PRICING,
   STUDIO_LEGAL_NAME,
+  TERMS_LAST_UPDATED,
 } from "../../lib/legal-studio-content";
+import { siteLinks } from "../../lib/site-links";
 import { pageMetadata } from "../../lib/site-metadata";
 
 export const metadata = pageMetadata({
   title: "Terms of Service",
   description:
-    "AuraStudioZa Terms of Service — InvoiceFast, Vehicle Logbook, Expense Report, free tools, billing, and acceptable use.",
+    "AuraStudioZa Terms of Service — InvoiceFast, Vehicle Logbook, Expense Report, TabKeeper, free tools, billing, and acceptable use.",
   path: "/terms",
   keywords: [
     "AuraStudioZa terms of service",
     "InvoiceFast terms",
     "Vehicle Logbook terms",
     "Expense Report terms",
+    "TabKeeper terms",
     "SaaS terms South Africa",
   ],
 });
@@ -28,7 +30,7 @@ export default function TermsPage() {
 
   return (
     <LegalPageShell title="Terms of Service">
-      <p className="legal-updated">Last updated: {LEGAL_LAST_UPDATED}</p>
+      <p className="legal-updated">Last updated: {TERMS_LAST_UPDATED}</p>
       <p>
         These Terms of Service (&quot;Terms&quot;) govern your use of products and services offered by{" "}
         {STUDIO_LEGAL_NAME} (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;). By creating an account,
@@ -48,6 +50,10 @@ export default function TermsPage() {
         <li>
           <strong>Expense Report</strong> —{" "}
           <a href="https://expenses.aurastudioza.com">expenses.aurastudioza.com</a>
+        </li>
+        <li>
+          <strong>TabKeeper</strong> — free Chrome and Edge extension at{" "}
+          <a href={siteLinks.tabkeeper}>aurastudioza.com/tabkeeper</a>
         </li>
         <li>
           <strong>Free tools</strong> — e.g. email signature generator and VAT calculator on{" "}
@@ -224,6 +230,23 @@ export default function TermsPage() {
         Same terms as InvoiceFast above: paid plans billed via Lemon Squeezy, 14-day refund window
         on initial purchase, cancellation stops future charges with access until end of period. See
         our <a href="/refund">Refund Policy</a>.
+      </p>
+
+      <h2 id="tabkeeper">TabKeeper</h2>
+      <p>
+        TabKeeper is a free browser extension for Chrome and Edge. It pins tabs you mark as active work,
+        archives idle tabs on your device, restores archived pages, and can close duplicate URLs. It does
+        not need an account. Tab data stays in the browser.
+      </p>
+      <p>
+        You are responsible for the tabs you pin, archive, restore, or close. Archived pages stay on your
+        device until you restore or clear them. Browser, store, or device issues can affect restore. See
+        the{" "}
+        <a href="https://aurastudioza.github.io/tabkeeper-privacy/">TabKeeper privacy policy</a> for how
+        the extension handles tab data.
+      </p>
+      <p>
+        TabKeeper is offered &quot;as is&quot; without warranties. We may change or remove it at any time.
       </p>
 
       <h2 id="free-tools">Free tools (aurastudioza.com)</h2>
