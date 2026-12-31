@@ -4,7 +4,7 @@ import { AboutPageContent } from "../../components/about/about-page-content";
 export const metadata = pageMetadata({
   title: "About AuraStudioZa",
   description:
-    "Meet AuraStudioZa — a South African solo-founder studio building InvoiceFast, Vehicle Logbook, and free tools for freelancers and small businesses.",
+    "Meet AuraStudioZa — a South African solo-founder studio building InvoiceFast, Vehicle Logbook, Expense Report, and free tools for freelancers and small businesses.",
   path: "/about",
   keywords: [
     "AuraStudioZa about",
@@ -12,6 +12,7 @@ export const metadata = pageMetadata({
     "freelancer tools South Africa",
     "solo founder SaaS SA",
     "InvoiceFast studio",
+    "Expense Report studio",
     "small business software Cape Town",
   ],
   openGraphTitle: "About AuraStudioZa — SA Freelancer & SMB Software",
